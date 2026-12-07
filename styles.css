@@ -421,6 +421,27 @@ footer a {
     color: var(--dark-green);
     text-decoration: underline;
 }
+/* Estilos para a nova seção de Artigos do Drive */
+.articles-section {
+    padding: 4rem 5%;
+    background-color: var(--light-green);
+    text-align: center;
+}
+
+.folder-viewer {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden; /* Impede que o iframe quebre as bordas */
+    padding: 10px;
+}
+
+.folder-viewer iframe {
+    border-radius: 10px;
+    display: block;
+}
 
 /* Responsividade para Celular */
 @media (max-width: 768px) {
